@@ -6,15 +6,15 @@ Download the source code for project and create the sub-directory simple-noteboo
 **Dependencies**  
 Install build dependencies from your GNU/Linux distribution's repository.
 ```
-     $ sudo apt install libgtk2.0-dev  
-     $ sudo apt install libgmime-2.6-dev  
+$ sudo apt install libgtk2.0-dev  
+$ sudo apt install libgmime-2.6-dev  
 ```
 **Build**  
 Change to sub-directory, clean test data, and compile and link the application.
 ```
-    $ cd simple-notebook  
-    $ make clean  
-    $ make all  
+$ cd simple-notebook  
+$ make clean  
+$ make all  
 ```
 **Test**  
 Run the application with local test notebook and resources.
